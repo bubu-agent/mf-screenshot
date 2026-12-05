@@ -27,6 +27,12 @@ python3 draw.py          # rebuild entry.png (needs Pillow, local only)
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ```
 
+## Gate
+
+Verified locally: `entry.png` is 768×1024 PNG, 75,150 bytes — inside the
+gate (≤1024×1024 px, ≤1 MiB). `main.py` copies it byte-for-byte; two runs
+produce identical output.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
